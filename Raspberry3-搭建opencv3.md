@@ -1,3 +1,4 @@
+
 _注意只适用于Python2, Opencv3, Raspberry3, Ubuntu14, debian jessie_
 ### 一系列更新
 ```
@@ -107,6 +108,7 @@ $  mkvirtualenv cv
 $ mkvirtualenv cv -p python3
 ```
 ### 下载opencv3
+```
 $ mkdir opencv3
 $ wget -O opencv.zip https://github.com/Itseez/opencv/archive/3.3.1.zip
 $ unzip opencv.zip
@@ -114,13 +116,14 @@ $ unzip opencv.zip
 和opencv版本必须统一
 $ wget -O opencv_contrib.zip https://github.com/Itseez/opencv_contrib/archive/3.3.1.zip
 $ unzip opencv_contrib.zip
+```
 ### 安装numpy(有点慢)
 ```
-pip install numpy -i https://pypi.douban.com/simple/ 
+$ pip install numpy -i https://pypi.douban.com/simple/ 
 ```
 ### 安装cmake
 ```
-apt-get install cmake
+$ apt-get install cmake
 ```
 ### 编译安装(ARM)opencv
 设置 ENABLE_NEON=ON ， ENABLE_VFPV3=ON 是为了提高树莓派的运算能力
@@ -136,7 +139,7 @@ $ cmake -D CMAKE_BUILD_TYPE=RELEASE \
     -D BUILD_TESTS=OFF \
     -D INSTALL_PYTHON_EXAMPLES=OFF \
     -D BUILD_EXAMPLES=OFF ..
-````
+```
 ### 编译安装(X86)opencv
 ```
 $ cd ~/opencv/opencv-3.3.1
@@ -148,7 +151,7 @@ $ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 	-D INSTALL_PYTHON_EXAMPLES=ON\
 	-D OPENCV_EXTRA_MODULES_PATH=~/opencv/opencv_contrib-3.3.1/modules \
 	-D BUILD_EXAMPLES=ON ..
-````
+```
 注意: 编译时候在 tiny-dnn: Download: v1.0.0a3.tar.gz 时候会很慢很慢，等一下就可以了
 ### 编译成功的样子
 ![image](https://user-images.githubusercontent.com/17525759/34243617-8fe491d2-e65c-11e7-8041-8b1b2df7a2e6.png)
