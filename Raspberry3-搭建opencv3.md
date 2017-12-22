@@ -1,8 +1,10 @@
 _注意只适用于Python2, Opencv3, Raspberry3, Ubuntu14, debian jessie_
-### 一些列更新
+### 一系列更新
 ```
 $ sudo apt-get update
 $ sudo apt-get upgrade
+
+# ubuntu 不需要
 $ sudo rpi-update
 ```
 ### 重启
