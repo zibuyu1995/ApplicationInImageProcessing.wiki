@@ -195,5 +195,9 @@ $ python
 >>> cv2.__version__
 '3.3.1'
 ```
+### 树莓派和计算机交互包
+```
+pip install "picamera[array]"
+```
 
 
